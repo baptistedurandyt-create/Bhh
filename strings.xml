@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">GlassClock</string>
+    <string name="widget_name">GlassClock • iOS Glass</string>
+    <string name="widget_description">Horloge numérique translucide, style verre fumé.</string>
+</resources>
